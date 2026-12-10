@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SecretScanning.Cli": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Git\\Idefix\\src"
+    }
+  }
+}
